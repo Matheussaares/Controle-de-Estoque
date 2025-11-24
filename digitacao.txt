@@ -1,0 +1,11 @@
+1;Teclado;10;150.00;Perifericos;5
+1;Mouse;20;80.00;Perifericos;10
+1;Monitor;5;900.00;Eletronicos;2
+1;Notebook;3;3500.00;Eletronicos;1
+1;Cadeira;4;800.00;Moveis;2
+2
+3;Perifericos
+6;Mouse;95.50
+5;Teclado
+4
+7
